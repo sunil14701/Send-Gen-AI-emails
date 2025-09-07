@@ -1,0 +1,5 @@
+**/config.yaml
+**/config.json
+**/ngrok.yaml
+**/venv/
+__pycache__/

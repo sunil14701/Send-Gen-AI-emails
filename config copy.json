@@ -1,0 +1,11 @@
+{
+  "GEMINI_API_KEY": "",
+  "emial_creds": {
+    "APP_PASSWORD": "",
+    "sender_email": ""
+  },
+  "ngrok_HTTP_URLS": {
+    "frontend": "https://20f9103ed4c9.ngrok-free.app",
+    "backend": "https://6f2c4d3b541a.ngrok-free.app"
+  }
+}

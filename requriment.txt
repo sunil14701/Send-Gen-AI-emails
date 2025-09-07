@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-google-genai
+google-auth
+google-auth-oauthlib
+google-api-python-client
